@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# личные данные и кэш
+config.json
+cache.db
+cache.db-*
+
+# временное
+_preview*
+_*.py
+.pytest_cache/

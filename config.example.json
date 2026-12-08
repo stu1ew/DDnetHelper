@@ -1,0 +1,9 @@
+{
+  "nickname": "",
+  "hotkey": "ctrl+shift+d",
+  "poll_interval_sec": 4,
+  "hidden_poll_interval_sec": 20,
+  "geometry": null,
+  "opacity": 0.97,
+  "click_through": false
+}
